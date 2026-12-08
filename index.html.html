@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Happy Birthday ❤️</title>
+<style>
+:root{--pink:#ff6f9f;--wine:#7e214a;--bg:#fff3f7;--cream:#fffaf7;--gold:#d8a65a}
+*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:#482534;background:linear-gradient(160deg,#fff7fa,#ffe3ee)}
+section{min-height:100vh;display:grid;place-items:center;padding:24px;position:relative;overflow:hidden}
+.card{width:min(920px,94vw);background:rgba(255,255,255,.8);border:1px solid #fff;border-radius:30px;box-shadow:0 24px 60px rgba(126,33,74,.15);padding:40px;text-align:center}
+h1,h2{font-family:Georgia,serif;color:var(--wine)}h1{font-size:clamp(3rem,9vw,7rem);line-height:.95;margin:.2em 0}
+.script{font-family:"Brush Script MT","Segoe Script",cursive;color:var(--pink);font-size:.8em;font-weight:400}
+p{line-height:1.7}.lead{font-size:1.15rem;max-width:700px;margin:0 auto 24px}
+button{border:0;border-radius:999px;padding:14px 22px;background:linear-gradient(135deg,var(--pink),var(--wine));color:#fff;font-weight:700;cursor:pointer;box-shadow:0 10px 24px rgba(126,33,74,.25)}
+.heart{position:absolute;font-size:24px;animation:float 6s ease-in-out infinite}.h2{right:10%;top:18%;animation-delay:-2s}.h3{left:12%;bottom:15%;animation-delay:-4s}
+@keyframes float{50%{transform:translateY(-28px) rotate(8deg)}}
+.cake{width:250px;height:220px;position:relative;margin:20px auto}.plate{position:absolute;bottom:0;left:10px;right:10px;height:26px;background:#edcbd7;border-radius:50%}
+.tier{position:absolute;left:50%;transform:translateX(-50%);background:linear-gradient(#fff,#ffd7e3);border:3px solid white;border-radius:28px;box-shadow:inset 0 -10px 0 #f4b6c9}.t1{width:220px;height:90px;bottom:24px}.t2{width:160px;height:74px;bottom:108px}
+.candle{position:absolute;left:118px;top:0;width:14px;height:48px;border-radius:7px;background:repeating-linear-gradient(45deg,#fff 0 7px,#e95c8f 7px 14px)}.flame{position:absolute;left:-3px;top:-28px;width:20px;height:28px;background:#ff9a3c;border-radius:50% 50% 55% 55%;transform:rotate(45deg);box-shadow:0 0 16px #ffc85a}
+.letter{text-align:left;font-family:Georgia,serif;font-size:1.2rem;line-height:1.85}.sign{font-family:"Brush Script MT","Segoe Script",cursive;color:var(--pink);font-size:2rem;text-align:right}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.memory{aspect-ratio:4/5;background:linear-gradient(145deg,#ffd7e5,#fff);border-radius:22px;display:grid;place-items:center;position:relative;padding:20px;font-family:Georgia,serif;color:#94506b;overflow:hidden}.memory img{width:100%;height:100%;object-fit:cover}.cap{position:absolute;left:12px;right:12px;bottom:12px;background:rgba(255,255,255,.85);padding:10px;border-radius:14px;font-family:Arial;font-weight:700;font-size:.9rem}
+.gift{font-size:88px}.surprise{display:none;margin:22px auto 0;max-width:650px;background:white;border:1px solid #f3c5d4;border-radius:20px;padding:20px}.show{display:block}
+.piece{position:fixed;top:-20px;width:10px;height:14px;z-index:99;animation:fall linear forwards}@keyframes fall{to{transform:translateY(110vh) rotate(720deg)}} 
+@media(max-width:700px){.grid{grid-template-columns:1fr}.card{padding:28px 18px}}
+</style>
+</head>
+<body>
+<section id="home">
+<div class="heart" style="left:8%;top:15%">💗</div><div class="heart h2">💕</div><div class="heart h3">✨</div>
+<div class="card">
+<p style="letter-spacing:.2em;text-transform:uppercase;font-weight:700;color:#7e214a">A little surprise made with love</p>
+<h1>Happy Birthday<br><span class="script" id="name1">My Love</span></h1>
+<p class="lead">Today is about your smile, your heart, your dreams and every little thing that makes you special to me.</p>
+<button onclick="openGift()">Open your gift 🎁</button>
+<p style="font-size:.85rem;color:#805b68;margin-top:14px">Made especially for 9 December ❤️</p>
+</div>
+</section>
+
+<section id="cake">
+<div class="card">
+<h2>Make a wish ✨</h2>
+<div class="cake"><div class="candle"><div class="flame" id="flame"></div></div><div class="tier t2"></div><div class="tier t1"></div><div class="plate"></div></div>
+<p class="lead">Close your eyes, make one beautiful wish… then tap below.</p>
+<button onclick="blow()">Blow the candle 🕯️</button>
+</div>
+</section>
+
+<section id="letter">
+<div class="card">
+<h2>A letter for you</h2>
+<div class="letter">
+I hope this birthday gives you back a little of all the happiness you bring into my life.<br><br>
+I love the way you can make an ordinary day feel special just by being there. I love your smile, your moods, your dreams, and even those moments when we annoy each other and still choose each other.<br><br>
+I wish this year gives you peace, confidence, success, beautiful memories and everything your heart quietly asks for. And through all of it, I hope I get to keep cheering for you, laughing with you and making more memories with you.<br><br>
+Happy Birthday, <b id="name2">my love</b>. You deserve to feel loved today and every day.
+</div>
+<div class="sign" id="sign">Always yours ❤️</div>
+</div>
+</section>
+
+<section id="memories">
+<div class="card">
+<h2>Our little story</h2>
+<p class="lead">Some moments I never want to forget.</p>
+<div class="grid">
+<div class="memory">Add your favourite photo 📸<div class="cap">The smile I can never get enough of</div></div>
+<div class="memory">Add your cutest photo together 💕<div class="cap">Us, being us</div></div>
+<div class="memory">Add a special memory ✨<div class="cap">One of my forever memories</div></div>
+</div>
+<p style="font-size:.82rem;color:#815e6c">Replace each memory box with &lt;img src="your-photo.jpg"&gt; when you add your photos.</p>
+</div>
+</section>
+
+<section id="final">
+<div class="card">
+<div class="gift">🎁</div>
+<h2>One last surprise</h2>
+<p class="lead">Because one birthday message is never enough for someone this special.</p>
+<button onclick="showSurprise()">Tap here 💝</button>
+<div class="surprise" id="surprise">
+<h2 style="font-size:2rem">Birthday Voucher 💌</h2>
+<p>Redeemable for one full day of your choice — your favourite food, your favourite place, zero arguments 😄, unlimited hugs, and me saying “yes” to the plan.</p>
+<p style="font-weight:700;color:#ff6f9f">Valid forever. No expiry. ❤️</p>
+</div>
+</div>
+</section>
+
+<script>
+const recipientName="My Love"; // change this
+const senderName="Yours";      // change this
+document.getElementById("name1").textContent=recipientName;
+document.getElementById("name2").textContent=recipientName;
+document.getElementById("sign").textContent=`Always ${senderName} ❤️`;
+
+function confetti(n=100){
+ const colors=["#ff6f9f","#7e214a","#d8a65a","#ffffff","#ffb7ca"];
+ for(let i=0;i<n;i++){let p=document.createElement("i");p.className="piece";p.style.left=Math.random()*100+"vw";p.style.background=colors[Math.floor(Math.random()*colors.length)];p.style.animationDuration=(2.4+Math.random()*2.8)+"s";p.style.animationDelay=Math.random()*.5+"s";document.body.appendChild(p);setTimeout(()=>p.remove(),6000)}
+}
+function openGift(){confetti(120);document.getElementById("cake").scrollIntoView({behavior:"smooth"})}
+function blow(){document.getElementById("flame").style.display="none";confetti(140);setTimeout(()=>document.getElementById("letter").scrollIntoView({behavior:"smooth"}),600)}
+function showSurprise(){document.getElementById("surprise").classList.add("show");confetti(160)}
+</script>
+</body>
+</html>
